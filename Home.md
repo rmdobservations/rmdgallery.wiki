@@ -1,0 +1,1 @@
+Welcome to the rmdgallery wiki! This project is made up of many disparate elements. jQuery tests, ajax, json, css, flickr photograph retrieval, forms. Most of my notes are in the index.html. When these are more solid I can put them in this wiki.
